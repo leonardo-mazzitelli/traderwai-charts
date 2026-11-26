@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "traderwai-charts": {
+      "type": "http",
+      "url": "https://mcp.traderwai.com/charts"
+    }
+  }
+}

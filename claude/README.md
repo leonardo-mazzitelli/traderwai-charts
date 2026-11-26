@@ -4,8 +4,6 @@
 
 Live trading charts, exact market data and strategy backtests inside Claude, from [TraderWAI](https://traderwai.com), plus three skills that make Claude analyse the markets the way a careful trader would.
 
-![Claude draws its analysis on a live gold chart](ai-draws-on-your-chart.png)
-
 ## What it does
 
 - **Live charts** for 40 symbols: major and cross forex pairs, gold, silver, oil, natural gas, stock indices, index and energy futures, Bitcoin and Ethereum, from 1 minute to monthly.
